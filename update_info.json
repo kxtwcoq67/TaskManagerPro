@@ -1,0 +1,12 @@
+{
+    "update_files":  [
+                         {
+                             "path":  "tmp/update.zip",
+                             "url":  "https://raw.githubusercontent.com/nbsp911/TaskManagerPro/master/update_v1.0.2.zip",
+                             "type":  "zip"
+                         }
+                     ],
+    "force_restart":  true,
+    "description":  "Full update package v1.0.2",
+    "version":  "1.0.2"
+}
